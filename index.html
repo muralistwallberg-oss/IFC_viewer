@@ -42,7 +42,7 @@
     border-radius: 7px; padding: 2px 7px; box-shadow: var(--shadow); }
 
   /* toolbar */
-  #toolbar { position: fixed; left: 50%; transform: translateX(-50%);
+  #toolbar { position: fixed; left: 50%; transform: translateX(-50%); width: max-content;   /* natural width, otherwise it is squeezed to 50% of the screen */
     bottom: calc(12px + env(safe-area-inset-bottom, 0px));
     display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 96vw;
     padding: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
